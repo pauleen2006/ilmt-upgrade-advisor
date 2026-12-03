@@ -1,0 +1,5 @@
+GitHub Enterprise Repository Details
+Repository URL: https://github.ibm.com/leepl/ILMT_DB2_upgradeadvisor
+Account: leepl
+Repository Name: ILMT_DB2_upgradeadvisor
+Local Source: C:\Users\102282778\.bob\playground\ILMT_DB2_upgradeadvisor\
